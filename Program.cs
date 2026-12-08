@@ -1,4 +1,4 @@
-using Week5_Activity.Students;
+using Week5_Activity.Pets;
 
 namespace Week5_Activity;
 
@@ -15,7 +15,7 @@ static class Program
         ApplicationConfiguration.Initialize();
         string dataDirectory = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Week5_Activity");
-        var repository = new StudentRepository(Path.Combine(dataDirectory, "students.db"));
-        Application.Run(new StudentForm(repository));
+        var repository = new PetRepository(Path.Combine(dataDirectory, "vetcare.db"));
+        Application.Run(new PetForm(repository));
     }
 }

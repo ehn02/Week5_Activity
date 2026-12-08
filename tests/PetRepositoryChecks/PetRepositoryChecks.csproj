@@ -6,10 +6,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="../../Students/Student.cs" Link="Student.cs" />
-    <Compile Include="../../Students/StudentInput.cs" Link="StudentInput.cs" />
-    <Compile Include="../../Students/SqliteNative.cs" Link="SqliteNative.cs" />
-    <Compile Include="../../Students/StudentRepository.cs" Link="StudentRepository.cs" />
+    <Compile Include="../../Pets/Pet.cs" Link="Pet.cs" />
+    <Compile Include="../../Pets/PetInput.cs" Link="PetInput.cs" />
+    <Compile Include="../../Pets/SqliteNative.cs" Link="SqliteNative.cs" />
+    <Compile Include="../../Pets/PetRepository.cs" Link="PetRepository.cs" />
     <EmbeddedResource Include="../../database/setup.sql" LogicalName="Week5_Activity.database.setup.sql" />
   </ItemGroup>
 </Project>

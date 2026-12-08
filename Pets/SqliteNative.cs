@@ -1,7 +1,7 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
 
-namespace Week5_Activity.Students;
+namespace Week5_Activity.Pets;
 
 internal static class SqliteNative
 {
@@ -67,9 +67,9 @@ internal static class SqliteNative
     internal static extern IntPtr ErrorMessage(IntPtr db);
 }
 
-public sealed class StudentDatabaseException : Exception
+public sealed class PetDatabaseException : Exception
 {
-    public StudentDatabaseException(string message) : base(message) { }
+    public PetDatabaseException(string message) : base(message) { }
 }
 
 internal sealed class SqliteDatabase : IDisposable
@@ -84,7 +84,7 @@ internal sealed class SqliteDatabase : IDisposable
             string message = _db == IntPtr.Zero ? "SQLite could not open the database."
                 : Marshal.PtrToStringUTF8(SqliteNative.ErrorMessage(_db)) ?? "SQLite open failed.";
             Dispose();
-            throw new StudentDatabaseException(message);
+            throw new PetDatabaseException(message);
         }
     }
 
@@ -101,7 +101,7 @@ internal sealed class SqliteDatabase : IDisposable
         return new SqliteStatement(this, statement);
     }
 
-    internal StudentDatabaseException Error() => new(
+    internal PetDatabaseException Error() => new(
         Marshal.PtrToStringUTF8(SqliteNative.ErrorMessage(_db)) ?? "SQLite error.");
 
     public void Dispose()
