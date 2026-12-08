@@ -1,0 +1,26 @@
+PASS: setup and empty GetAll
+PASS: repeated setup keeps one usable table
+PASS: apostrophe add and lower boundary
+PASS: upper boundary and GetAll
+PASS: blank name rejected
+PASS: blank course rejected
+PASS: nonnumeric year rejected
+PASS: year 0 rejected
+PASS: year 5 rejected
+PASS: year 9 rejected
+PASS: overlong fields rejected
+PASS: blank year rejected without writing
+PASS: maximum field lengths accepted
+PASS: reopened repository reads persisted rows
+PASS: unsafe concatenation breaks apostrophe input
+PASS: unsafe SQL fails on nonnumeric year
+PASS: unsafe SQL hits CHECK for year 9
+PASS: isolated unsafe update reproduced
+PASS: backup restored before retest
+PASS: update selected ID
+PASS: missing update affects zero
+PASS: delete selected ID
+PASS: missing delete affects zero
+PASS: database CHECK rejects year 9
+PASS: connection failure reports database exception
+25 checks passed. Temporary database is removed after the run.
